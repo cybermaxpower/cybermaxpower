@@ -2,15 +2,15 @@
 
 **Linux enthusiast · Bash scripting · Open-source utilities**
 
-I'm an independent developer based in the UK, creating lightweight Linux utilities, desktop enhancements and practical tools to make everyday tasks easier.
+I'm a Linux enthusiast from the UK who enjoys creating useful little tools and utilities for the Linux desktop.
 
-I enjoy finding solutions to everyday Linux desktop problems and turning them into useful, easy-to-use applications.
+I like finding solutions to everyday problems and turning them into something that other people might find useful too.
 
-## 💡 My Development Philosophy
+## 💡 How I Develop
 
-I believe Linux tools should be lightweight, practical and efficient. I prefer using native desktop technologies and straightforward Bash scripting rather than introducing unnecessary dependencies or heavyweight frameworks.
+I like my Linux tools to be lightweight, practical and straightforward. I prefer using what's already available on the system, including native desktop tools and Bash scripting, rather than adding unnecessary dependencies or complicated frameworks.
 
-Most of my projects start with a problem I've encountered myself. I build, test and refine these tools on my own systems before sharing them with the wider Linux community.
+Most of my projects start because I've come across something I'd like to fix or make easier. I build and test things on my own systems, make improvements along the way, and share them when I'm happy with how they work.
 
 ---
 
@@ -87,17 +87,19 @@ A collection of custom desktop wallpapers featuring dark metallic designs.
 
 ## 🤖 AI-Assisted Development
 
-I use AI tools as collaborative development assistants to help brainstorm ideas, explore solutions, review code and troubleshoot problems.
+I sometimes use AI tools to help with development, whether that's bouncing ideas around, working through problems, checking code or troubleshooting.
 
-AI can help accelerate development, but I remain responsible for the projects. I manually test, review and refine my scripts to make sure they work as intended.
+They're useful tools, but I still do the testing myself and make sure I'm happy with how things work before including changes in my projects.
 
 ---
 
 ## 🤝 Contributions & Feedback
 
-I'm always interested in suggestions, bug reports and ideas for improving my projects.
+I'm always happy to hear suggestions, bug reports or ideas for improving my projects.
 
-If you find something useful, feel free to leave a star, open an issue or contribute through a pull request.
+If you find something useful, feel free to leave a star, open an issue or get involved with a pull request.
+
+
 
 ---
 
