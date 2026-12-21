@@ -14,13 +14,13 @@ I like finding solutions to everyday problems and turning them into something th
 <tr>
 <td width="50%" valign="top">
 
-### [Deb Progress Installer](https://github.com/cybermaxpower/deb-progress-installer)
+### [upall](https://github.com/cybermaxpower/upall)
 
-<a href="https://github.com/cybermaxpower/deb-progress-installer">
-<img src="https://raw.githubusercontent.com/cybermaxpower/deb-progress-installer/main/Live-Preview.png" width="100%" alt="Deb Progress Installer preview">
+<a href="https://github.com/cybermaxpower/upall">
+<img src="https://raw.githubusercontent.com/cybermaxpower/upall/main/screenshot.png" width="100%" alt="upall terminal preview">
 </a>
 
-A graphical Debian package installer using Zenity, with installation, reinstallation and removal options and visual progress feedback.
+A cross-distribution Linux update utility that brings supported system packages, Flatpaks and Snaps together under one command.
 
 </td>
 <td width="50%" valign="top">
@@ -34,8 +34,20 @@ A graphical Debian package installer using Zenity, with installation, reinstalla
 A graphical Linux system updater written in Bash, supporting APT, Pacman, Yay, Flatpak and Snap.
 
 </td>
+
 </tr>
 <tr>
+<td width="50%" valign="top">
+
+### [Deb Progress Installer](https://github.com/cybermaxpower/deb-progress-installer)
+
+<a href="https://github.com/cybermaxpower/deb-progress-installer">
+<img src="https://raw.githubusercontent.com/cybermaxpower/deb-progress-installer/main/Live-Preview.png" width="100%" alt="Deb Progress Installer preview">
+</a>
+
+A graphical Debian package installer using Zenity, with installation, reinstallation and removal options and visual progress feedback.
+
+</td>
 <td width="50%" valign="top">
 
 ### [Flatpak Progress Installer](https://github.com/cybermaxpower/flatpak-progress-installer)
@@ -47,17 +59,8 @@ A graphical Linux system updater written in Bash, supporting APT, Pacman, Yay, F
 A graphical Flatpak installer providing real-time installation progress and desktop integration.
 
 </td>
-<td width="50%" valign="top">
 
-### [upall](https://github.com/cybermaxpower/upall)
 
-<a href="https://github.com/cybermaxpower/upall">
-<img src="https://raw.githubusercontent.com/cybermaxpower/upall/main/screenshot.png" width="100%" alt="upall terminal preview">
-</a>
-
-A cross-distribution Linux update utility that brings supported system packages, Flatpaks and Snaps together under one command.
-
-</td>
 </tr>
 </table>
 
