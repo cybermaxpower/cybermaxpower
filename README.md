@@ -6,12 +6,6 @@ I'm a Linux enthusiast from the UK who enjoys creating useful little tools and u
 
 I like finding solutions to everyday problems and turning them into something that other people might find useful too.
 
-## 💡 How I Develop
-
-I like my Linux tools to be lightweight, practical and straightforward. I prefer using what's already available on the system, including native desktop tools and Bash scripting, rather than adding unnecessary dependencies or complicated frameworks.
-
-Most of my projects start because I've come across something I'd like to fix or make easier. I build and test things on my own systems, make improvements along the way, and share them when I'm happy with how they work.
-
 ---
 
 ## 🚀 Featured Projects
@@ -72,6 +66,14 @@ A cross-distribution Linux update utility that brings supported system packages,
 [**MX Linux Wallpapers**](https://github.com/cybermaxpower/wallpapers)
 
 A collection of custom desktop wallpapers featuring dark metallic designs.
+
+---
+
+## 💡 How I Develop
+
+I like my Linux tools to be lightweight, practical and straightforward. I prefer using what's already available on the system, including native desktop tools and Bash scripting, rather than adding unnecessary dependencies or complicated frameworks.
+
+Most of my projects start because I've come across something I'd like to fix or make easier. I build and test things on my own systems, make improvements along the way, and share them when I'm happy with how they work.
 
 ---
 
