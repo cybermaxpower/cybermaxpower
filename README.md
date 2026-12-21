@@ -76,12 +76,14 @@ A collection of custom desktop wallpapers featuring dark metallic designs.
 ---
 
 ## 🛠️ Technologies & Tools
-
 - **Languages:** Bash / Shell scripting
+- **Code editing:** Pluma
+- **Graphics and image editing:** Pinta
 - **Graphical interfaces:** Zenity, YAD
 - **Desktop integration:** GTK, desktop launchers and file manager integration
 - **Package management:** APT, Pacman, Yay, Flatpak, Snap
 - **Platforms:** Linux
+  
 
 ---
 
